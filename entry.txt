@@ -1,0 +1,1 @@
+Do the boring check first: re-read the request, confirm the exact name, test the small case. Confidence is cheap; proof is your job.
